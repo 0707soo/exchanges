@@ -2,32 +2,32 @@
   "source": "hanabank",
   "poll_mode": "scheduled-five-minute-with-manual-dispatch",
   "trigger_reason": "chain-keeper",
-  "window_started_at_utc": "2026-11-30T15:25:51.252493+00:00",
-  "window_ended_at_utc": "2026-11-30T15:26:01.511898+00:00",
+  "window_started_at_utc": "2026-11-30T15:31:11.361429+00:00",
+  "window_ended_at_utc": "2026-11-30T15:31:20.889844+00:00",
   "attempt_count": 1,
-  "last_attempt_at_utc": "2026-11-30T15:25:51.252493+00:00",
+  "last_attempt_at_utc": "2026-11-30T15:31:11.361429+00:00",
   "last_attempt_success": true,
-  "last_success_at_utc": "2026-11-30T15:25:58.227225+00:00",
+  "last_success_at_utc": "2026-11-30T15:31:16.952139+00:00",
   "warnings": [],
   "last_error": null,
   "last_log_excerpt": [
-    "rows=58 changed=True sequence=1013"
+    "rows=58 changed=True sequence=1029"
   ],
   "attempt_logs": [
     {
-      "attempted_at_utc": "2026-11-30T15:25:51.252493+00:00",
+      "attempted_at_utc": "2026-11-30T15:31:11.361429+00:00",
       "exit_code": 0,
       "changed": true,
-      "sequence_before": 1002,
-      "sequence_after": 1013,
+      "sequence_before": 1013,
+      "sequence_after": 1029,
       "log_excerpt": [
-        "rows=58 changed=True sequence=1013"
+        "rows=58 changed=True sequence=1029"
       ]
     }
   ],
   "latest_published_at_kst": "2026-11-30T21:03:00+09:00",
-  "latest_captured_at_utc": "2026-11-30T15:25:51.340568+00:00",
-  "latest_sequence": 1013,
+  "latest_captured_at_utc": "2026-11-30T15:31:11.460277+00:00",
+  "latest_sequence": 1029,
   "failure_streak": 0,
   "total_failures": 937,
   "next_delay_seconds": 300,
