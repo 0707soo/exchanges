@@ -654,188 +654,6 @@
   },
   "snapshots": [
     {
-      "published_text": "2026년12월01일 13시30분00초",
-      "published_at_kst": "2026-12-01T13:30:00+09:00",
-      "captured_at_utc": "2026-12-01T04:31:50.821803+00:00",
-      "sequence": 258,
-      "rows": {
-        "USD": {
-          "base_rate": 1324.5
-        },
-        "JPY": {
-          "base_rate": 829.52
-        },
-        "EUR": {
-          "base_rate": 1442.58
-        },
-        "CNY": {
-          "base_rate": 199.07
-        },
-        "HKD": {
-          "base_rate": 169.02
-        },
-        "THB": {
-          "base_rate": 39.12
-        },
-        "TWD": {
-          "base_rate": 40.28
-        },
-        "PHP": {
-          "base_rate": 20.79
-        },
-        "SGD": {
-          "base_rate": 1026.78
-        },
-        "AUD": {
-          "base_rate": 879.07
-        },
-        "VND": {
-          "base_rate": 5.11
-        },
-        "GBP": {
-          "base_rate": 1728.8
-        },
-        "CAD": {
-          "base_rate": 928.66
-        },
-        "MYR": {
-          "base_rate": 320.9
-        },
-        "RUB": {
-          "base_rate": 16.08
-        },
-        "ZAR": {
-          "base_rate": 76.51
-        },
-        "NOK": {
-          "base_rate": 134.95
-        },
-        "NZD": {
-          "base_rate": 720.13
-        },
-        "DKK": {
-          "base_rate": 193.03
-        },
-        "MXN": {
-          "base_rate": 67.4
-        },
-        "MNT": {
-          "base_rate": 0.37
-        },
-        "BHD": {
-          "base_rate": 3510.0
-        },
-        "BDT": {
-          "base_rate": 10.55
-        },
-        "BRL": {
-          "base_rate": 237.85
-        },
-        "BND": {
-          "base_rate": 1026.78
-        },
-        "SAR": {
-          "base_rate": 353.02
-        },
-        "LKR": {
-          "base_rate": 3.98
-        },
-        "SEK": {
-          "base_rate": 128.85
-        },
-        "CHF": {
-          "base_rate": 1575.19
-        },
-        "AED": {
-          "base_rate": 360.64
-        },
-        "DZD": {
-          "base_rate": 9.63
-        },
-        "OMR": {
-          "base_rate": 3440.17
-        },
-        "JOD": {
-          "base_rate": 1868.12
-        },
-        "ILS": {
-          "base_rate": 403.98
-        },
-        "EGP": {
-          "base_rate": 24.36
-        },
-        "INR": {
-          "base_rate": 14.44
-        },
-        "IDR": {
-          "base_rate": 7.2
-        },
-        "CZK": {
-          "base_rate": 59.2
-        },
-        "CLP": {
-          "base_rate": 1.28
-        },
-        "KZT": {
-          "base_rate": 2.9
-        },
-        "QAR": {
-          "base_rate": 363.27
-        },
-        "KES": {
-          "base_rate": 10.18
-        },
-        "COP": {
-          "base_rate": 0.38
-        },
-        "KWD": {
-          "base_rate": 4224.21
-        },
-        "TZS": {
-          "base_rate": 0.5
-        },
-        "TRY": {
-          "base_rate": 26.05
-        },
-        "PKR": {
-          "base_rate": 4.79
-        },
-        "PLN": {
-          "base_rate": 323.23
-        },
-        "HUF": {
-          "base_rate": 3.91
-        },
-        "NPR": {
-          "base_rate": 9.02
-        },
-        "MOP": {
-          "base_rate": 164.07
-        },
-        "KHR": {
-          "base_rate": 0.32
-        },
-        "FJD": {
-          "base_rate": 576.36
-        },
-        "LYD": {
-          "base_rate": 204.39
-        },
-        "RON": {
-          "base_rate": 270.0
-        },
-        "MMK": {
-          "base_rate": 0.63
-        },
-        "ETB": {
-          "base_rate": 8.18
-        },
-        "UZS": {
-          "base_rate": 0.11
-        }
-      }
-    },
-    {
       "published_text": "2026년12월01일 13시34분00초",
       "published_at_kst": "2026-12-01T13:34:00+09:00",
       "captured_at_utc": "2026-12-01T04:37:09.641682+00:00",
@@ -18841,6 +18659,188 @@
         },
         "RON": {
           "base_rate": 271.0
+        },
+        "MMK": {
+          "base_rate": 0.63
+        },
+        "ETB": {
+          "base_rate": 8.09
+        },
+        "UZS": {
+          "base_rate": 0.11
+        }
+      }
+    },
+    {
+      "published_text": "2026년12월01일 21시01분00초",
+      "published_at_kst": "2026-12-01T21:01:00+09:00",
+      "captured_at_utc": "2026-12-01T14:17:48.265874+00:00",
+      "sequence": 572,
+      "rows": {
+        "USD": {
+          "base_rate": 1329.2
+        },
+        "JPY": {
+          "base_rate": 831.06
+        },
+        "EUR": {
+          "base_rate": 1447.03
+        },
+        "CNY": {
+          "base_rate": 199.34
+        },
+        "HKD": {
+          "base_rate": 169.58
+        },
+        "THB": {
+          "base_rate": 39.22
+        },
+        "TWD": {
+          "base_rate": 40.38
+        },
+        "PHP": {
+          "base_rate": 20.84
+        },
+        "SGD": {
+          "base_rate": 1028.67
+        },
+        "AUD": {
+          "base_rate": 882.85
+        },
+        "VND": {
+          "base_rate": 5.13
+        },
+        "GBP": {
+          "base_rate": 1732.28
+        },
+        "CAD": {
+          "base_rate": 931.89
+        },
+        "MYR": {
+          "base_rate": 321.61
+        },
+        "RUB": {
+          "base_rate": 16.05
+        },
+        "ZAR": {
+          "base_rate": 76.2
+        },
+        "NOK": {
+          "base_rate": 135.42
+        },
+        "NZD": {
+          "base_rate": 722.82
+        },
+        "DKK": {
+          "base_rate": 193.63
+        },
+        "MXN": {
+          "base_rate": 67.4
+        },
+        "MNT": {
+          "base_rate": 0.37
+        },
+        "BHD": {
+          "base_rate": 3525.26
+        },
+        "BDT": {
+          "base_rate": 10.57
+        },
+        "BRL": {
+          "base_rate": 237.89
+        },
+        "BND": {
+          "base_rate": 1028.67
+        },
+        "SAR": {
+          "base_rate": 354.14
+        },
+        "LKR": {
+          "base_rate": 3.99
+        },
+        "SEK": {
+          "base_rate": 129.28
+        },
+        "CHF": {
+          "base_rate": 1573.3
+        },
+        "AED": {
+          "base_rate": 361.91
+        },
+        "DZD": {
+          "base_rate": 9.67
+        },
+        "OMR": {
+          "base_rate": 3452.38
+        },
+        "JOD": {
+          "base_rate": 1874.75
+        },
+        "ILS": {
+          "base_rate": 408.83
+        },
+        "EGP": {
+          "base_rate": 24.6
+        },
+        "INR": {
+          "base_rate": 14.37
+        },
+        "IDR": {
+          "base_rate": 7.25
+        },
+        "CZK": {
+          "base_rate": 59.43
+        },
+        "CLP": {
+          "base_rate": 1.29
+        },
+        "KZT": {
+          "base_rate": 2.93
+        },
+        "QAR": {
+          "base_rate": 364.64
+        },
+        "KES": {
+          "base_rate": 10.21
+        },
+        "COP": {
+          "base_rate": 0.38
+        },
+        "KWD": {
+          "base_rate": 4236.49
+        },
+        "TZS": {
+          "base_rate": 0.49
+        },
+        "TRY": {
+          "base_rate": 26.15
+        },
+        "PKR": {
+          "base_rate": 4.81
+        },
+        "PLN": {
+          "base_rate": 325.75
+        },
+        "HUF": {
+          "base_rate": 3.92
+        },
+        "NPR": {
+          "base_rate": 8.98
+        },
+        "MOP": {
+          "base_rate": 164.73
+        },
+        "KHR": {
+          "base_rate": 0.33
+        },
+        "FJD": {
+          "base_rate": 578.67
+        },
+        "LYD": {
+          "base_rate": 204.92
+        },
+        "RON": {
+          "base_rate": 270.91
         },
         "MMK": {
           "base_rate": 0.63
