@@ -2,41 +2,33 @@
   "source": "hanabank",
   "poll_mode": "scheduled-five-minute-with-manual-dispatch",
   "trigger_reason": "chain-keeper",
-  "window_started_at_utc": "2026-12-04T20:12:39.711925+00:00",
-  "window_ended_at_utc": "2026-12-04T20:12:52.396279+00:00",
+  "window_started_at_utc": "2026-12-04T20:17:57.068744+00:00",
+  "window_ended_at_utc": "2026-12-04T20:18:10.239403+00:00",
   "attempt_count": 1,
-  "last_attempt_at_utc": "2026-12-04T20:12:39.711925+00:00",
-  "last_attempt_success": false,
-  "last_success_at_utc": "2026-12-04T20:02:40.065250+00:00",
+  "last_attempt_at_utc": "2026-12-04T20:17:57.068744+00:00",
+  "last_attempt_success": true,
+  "last_success_at_utc": "2026-12-04T20:18:06.038578+00:00",
   "warnings": [],
-  "last_error": "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "last_error": null,
   "last_log_excerpt": [
-    "    html = fetch_html(now_kst)",
-    "           ^^^^^^^^^^^^^^^^^^^",
-    "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
-    "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-    "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    "rows=58 changed=False sequence=882"
   ],
   "attempt_logs": [
     {
-      "attempted_at_utc": "2026-12-04T20:12:39.711925+00:00",
-      "exit_code": 1,
+      "attempted_at_utc": "2026-12-04T20:17:57.068744+00:00",
+      "exit_code": 0,
       "changed": false,
       "sequence_before": 882,
       "sequence_after": 882,
       "log_excerpt": [
-        "    html = fetch_html(now_kst)",
-        "           ^^^^^^^^^^^^^^^^^^^",
-        "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
-        "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-        "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "rows=58 changed=False sequence=882"
       ]
     }
   ],
   "latest_published_at_kst": "2026-12-04T21:05:00+09:00",
-  "latest_captured_at_utc": "2026-12-04T20:02:35.542875+00:00",
+  "latest_captured_at_utc": "2026-12-04T20:17:57.187332+00:00",
   "latest_sequence": 882,
-  "failure_streak": 2,
+  "failure_streak": 0,
   "total_failures": 1015,
   "next_delay_seconds": 300,
   "chain_driver": "github-actions-schedule"
