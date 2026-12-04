@@ -1,16 +1,12 @@
 [
   {
-    "attempted_at_utc": "2026-12-04T18:21:40.010119+00:00",
-    "exit_code": 1,
-    "changed": false,
+    "attempted_at_utc": "2026-12-04T18:26:39.203686+00:00",
+    "exit_code": 0,
+    "changed": true,
     "sequence_before": 862,
-    "sequence_after": 862,
+    "sequence_after": 864,
     "log_excerpt": [
-      "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 444, in main",
-      "    validate_snapshot(snapshot, previous)",
-      "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 279, in validate_snapshot",
-      "    raise ValueError(\"필수 통화 누락 또는 알 수 없는 통화\")",
-      "ValueError: 필수 통화 누락 또는 알 수 없는 통화"
+      "rows=58 changed=True sequence=864"
     ]
   }
 ]
