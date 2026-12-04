@@ -2,34 +2,42 @@
   "source": "hanabank",
   "poll_mode": "scheduled-five-minute-with-manual-dispatch",
   "trigger_reason": "chain-keeper",
-  "window_started_at_utc": "2026-12-04T18:16:05.657411+00:00",
-  "window_ended_at_utc": "2026-12-04T18:16:29.165426+00:00",
+  "window_started_at_utc": "2026-12-04T18:21:40.010119+00:00",
+  "window_ended_at_utc": "2026-12-04T18:21:41.762060+00:00",
   "attempt_count": 1,
-  "last_attempt_at_utc": "2026-12-04T18:16:05.657411+00:00",
-  "last_attempt_success": true,
+  "last_attempt_at_utc": "2026-12-04T18:21:40.010119+00:00",
+  "last_attempt_success": false,
   "last_success_at_utc": "2026-12-04T18:16:24.849855+00:00",
   "warnings": [],
-  "last_error": null,
+  "last_error": "ValueError: 필수 통화 누락 또는 알 수 없는 통화",
   "last_log_excerpt": [
-    "rows=58 changed=True sequence=862"
+    "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 444, in main",
+    "    validate_snapshot(snapshot, previous)",
+    "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 279, in validate_snapshot",
+    "    raise ValueError(\"필수 통화 누락 또는 알 수 없는 통화\")",
+    "ValueError: 필수 통화 누락 또는 알 수 없는 통화"
   ],
   "attempt_logs": [
     {
-      "attempted_at_utc": "2026-12-04T18:16:05.657411+00:00",
-      "exit_code": 0,
-      "changed": true,
-      "sequence_before": 861,
+      "attempted_at_utc": "2026-12-04T18:21:40.010119+00:00",
+      "exit_code": 1,
+      "changed": false,
+      "sequence_before": 862,
       "sequence_after": 862,
       "log_excerpt": [
-        "rows=58 changed=True sequence=862"
+        "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 444, in main",
+        "    validate_snapshot(snapshot, previous)",
+        "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 279, in validate_snapshot",
+        "    raise ValueError(\"필수 통화 누락 또는 알 수 없는 통화\")",
+        "ValueError: 필수 통화 누락 또는 알 수 없는 통화"
       ]
     }
   ],
   "latest_published_at_kst": "2026-12-04T21:04:00+09:00",
   "latest_captured_at_utc": "2026-12-04T18:16:05.776497+00:00",
   "latest_sequence": 862,
-  "failure_streak": 0,
-  "total_failures": 1010,
+  "failure_streak": 1,
+  "total_failures": 1011,
   "next_delay_seconds": 300,
   "chain_driver": "github-actions-schedule"
 }
