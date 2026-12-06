@@ -1,16 +1,12 @@
 [
   {
-    "attempted_at_utc": "2026-12-06T19:35:41.686074+00:00",
-    "exit_code": 1,
+    "attempted_at_utc": "2026-12-06T19:40:59.523766+00:00",
+    "exit_code": 0,
     "changed": false,
     "sequence_before": 893,
     "sequence_after": 893,
     "log_excerpt": [
-      "    html = fetch_html(now_kst)",
-      "           ^^^^^^^^^^^^^^^^^^^",
-      "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
-      "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-      "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "rows=58 changed=False sequence=893"
     ]
   }
 ]
