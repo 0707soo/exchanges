@@ -60,10 +60,22 @@ jobs:
           from datetime import datetime, timezone
           from pathlib import Path
 
+          from scripts.keeper_recovery import (
+              age_seconds,
+              confirmed_jobless_runs,
+          )
+
           monitor_minutes = int(os.environ.get('MONITOR_MINUTES', '330'))
           stale_limit_seconds = int(os.environ.get('STALE_LIMIT_SECONDS', '1800'))
           continue_keeper = os.environ.get('CONTINUE_KEEPER', 'true').lower() == 'true'
           deadline = time.time() + monitor_minutes * 60
+          recovery_attempted = False
+          dispatch_args = [
+              'gh', 'workflow', 'run', 'rates-burst-sync.yml',
+              '--repo', '0707soo/exchanges',
+              '-f', 'continue_chain=true',
+              '-f', 'trigger_reason=chain-keeper',
+          ]
 
           def run_workflow_with_retry(args, kind, attempts=5, base_sleep=15):
               last_error = None
@@ -92,14 +104,20 @@ jobs:
               path = Path('data/status.json')
               if not path.exists():
                   return {}
-              return json.loads(path.read_text(encoding='utf-8'))
+              status = json.loads(path.read_text(encoding='utf-8'))
+              if not isinstance(status, dict):
+                  raise ValueError('Unexpected collector status')
+              return status
 
           def git_refresh(attempts=5, base_sleep=10):
               last_error = None
               for attempt in range(1, attempts + 1):
                   proc = subprocess.run(['git', 'fetch', 'origin', 'main'], capture_output=True, text=True)
                   if proc.returncode == 0:
-                      subprocess.run(['git', 'checkout', '--force', 'origin/main', '--', 'data/status.json'], check=False)
+                      proc = subprocess.run([
+                          'git', 'checkout', '--force', 'origin/main', '--', 'data/status.json',
+                      ], capture_output=True, text=True)
+                  if proc.returncode == 0:
                       return True
                   last_error = (proc.stderr or proc.stdout or '').strip()
                   print(json.dumps({
@@ -121,60 +139,84 @@ jobs:
                   'gh', 'run', 'list',
                   '--repo', '0707soo/exchanges',
                   '--workflow', 'rates-burst-sync.yml',
-                  '--limit', '10',
+                  '--limit', '30',
                   '--json', 'databaseId,status,conclusion,createdAt,event'
-              ], text=True)
-              return json.loads(out)
+              ], text=True, timeout=20)
+              runs = json.loads(out)
+              if not isinstance(runs, list) or not all(isinstance(run, dict) for run in runs):
+                  raise ValueError('Unexpected collector run list')
+              return runs
 
-          def any_active(runs):
-              return any(run.get('status') in ('queued', 'in_progress') for run in runs)
+          def job_count(run_id):
+              out = subprocess.check_output([
+                  'gh', 'api', f'repos/0707soo/exchanges/actions/runs/{run_id}/jobs?filter=latest&per_page=1',
+              ], text=True, timeout=20)
+              response = json.loads(out)
+              # Never treat a missing or inconsistent jobs response as zero.
+              if response.get('jobs') == []:
+                  return response.get('total_count')
+              return None
+
+          def snapshot():
+              if not git_refresh():
+                  raise RuntimeError('Could not refresh collector status')
+              return read_status(), list_runs(), datetime.now(timezone.utc)
 
           while time.time() < deadline:
-              refreshed = git_refresh()
-              status = read_status()
-              runs = list_runs()
-              if not refreshed:
-                  print(json.dumps({
-                      'action': 'continue-after-git-fetch-failure',
-                      'status': status,
-                  }, ensure_ascii=False))
-              active = any_active(runs)
-              now = datetime.now(timezone.utc)
-              ended = status.get('window_ended_at_utc')
-              stale = True
-              if ended:
-                  ended_dt = datetime.fromisoformat(ended)
-                  stale = (now - ended_dt).total_seconds() > stale_limit_seconds
+              try:
+                  status, runs, now = snapshot()
+                  # Treat unknown non-terminal states as busy, not as permission
+                  # to queue another collection.
+                  active = any(run.get('status') != 'completed' for run in runs)
+                  age = age_seconds(status.get('window_ended_at_utc'), now)
+                  stale = age is None or age > stale_limit_seconds
+                  delay = int(status.get('next_delay_seconds') or 120)
 
-              delay = int(status.get('next_delay_seconds') or 120)
-              should_dispatch = stale or not active
-
-              if should_dispatch and not active:
-                  print(json.dumps({
-                      'action': 'dispatch',
-                      'reason': 'stale-status' if stale else 'no-active-run',
-                      'delay': delay,
-                      'status': status,
-                  }, ensure_ascii=False))
-                  dispatched = run_workflow_with_retry([
-                      'gh', 'workflow', 'run', 'rates-burst-sync.yml',
-                      '--repo', '0707soo/exchanges',
-                      '-f', 'continue_chain=true',
-                      '-f', 'trigger_reason=chain-keeper'
-                  ], 'dispatch-rates')
-                  if dispatched:
-                      time.sleep(15)
+                  if not active:
+                      print(json.dumps({
+                          'action': 'dispatch',
+                          'reason': 'stale-status' if stale else 'no-active-run',
+                          'delay': delay,
+                          'status': status,
+                      }, ensure_ascii=False))
+                      dispatched = run_workflow_with_retry(dispatch_args, 'dispatch-rates')
+                      time.sleep(15 if dispatched else 60)
                   else:
-                      time.sleep(60)
-              else:
+                      # Verify jobless queues again just before trying recovery.
+                      # Never cancel runs: collector concurrency remains in force.
+                      candidates = ()
+                      if stale and not recovery_attempted:
+                          candidates = confirmed_jobless_runs(
+                              (status, runs, now), snapshot,
+                              stale_limit_seconds, job_count,
+                          )
+                      if candidates:
+                          # One request per keeper run, even if its result is
+                          # uncertain; a later keeper also observes the run cooldown.
+                          recovery_attempted = True
+                          print(json.dumps({
+                              'action': 'dispatch',
+                              'reason': 'stale-jobless-queue',
+                              'queued_run_ids': candidates,
+                          }), flush=True)
+                          proc = subprocess.run(dispatch_args, timeout=30, check=False)
+                          print(json.dumps({
+                              'action': 'jobless-recovery-result',
+                              'exit_code': proc.returncode,
+                          }), flush=True)
+                      else:
+                          print(json.dumps({
+                              'action': 'wait-active',
+                              'reason': 'stale-but-run-active' if stale else 'healthy',
+                              'delay': delay,
+                          }), flush=True)
+                  time.sleep(30 if stale else max(30, min(delay, 300)))
+              except (OSError, subprocess.SubprocessError, ValueError, RuntimeError) as exc:
                   print(json.dumps({
-                      'action': 'wait-active' if active else 'wait',
-                      'reason': 'stale-but-run-active' if stale and active else 'healthy',
-                      'delay': delay,
-                  }, ensure_ascii=False))
-
-              sleep_for = 30 if stale else max(30, min(delay, 300))
-              time.sleep(sleep_for)
+                      'action': 'wait-after-lookup-error',
+                      'error': str(exc),
+                  }), flush=True)
+                  time.sleep(60)
 
           if continue_keeper:
               print(json.dumps({'action': 'redispatch-self'}, ensure_ascii=False))
