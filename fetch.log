@@ -1,12 +1,12 @@
 [
   {
-    "attempted_at_utc": "2026-12-24T23:19:56.589304+00:00",
+    "attempted_at_utc": "2026-12-24T23:26:03.538982+00:00",
     "exit_code": 0,
-    "changed": false,
+    "changed": true,
     "sequence_before": 1010,
-    "sequence_after": 1010,
+    "sequence_after": 1011,
     "log_excerpt": [
-      "rows=58 changed=False sequence=1010"
+      "rows=58 changed=True sequence=1011"
     ]
   }
 ]
