@@ -1,12 +1,16 @@
 [
   {
-    "attempted_at_utc": "2026-12-24T02:46:37.492941+00:00",
-    "exit_code": 0,
-    "changed": true,
-    "sequence_before": 165,
+    "attempted_at_utc": "2026-12-24T02:51:51.305091+00:00",
+    "exit_code": 1,
+    "changed": false,
+    "sequence_before": 168,
     "sequence_after": 168,
     "log_excerpt": [
-      "rows=58 changed=True sequence=168"
+      "    html = fetch_html(now_kst)",
+      "           ^^^^^^^^^^^^^^^^^^^",
+      "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
+      "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
+      "RuntimeError: 환율 수집 실패: HTTPSConnectionPool(host='hanabank.com', port=443): Max retries exceeded with url: /cont/mall/mall15/mall1501/index.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='hanabank.com', port=443) at 0x7fa3b9b1db10>, 'Connection to hanabank.com timed out. (connect timeout=5)'))"
     ]
   }
 ]
