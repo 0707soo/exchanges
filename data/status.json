@@ -2,41 +2,33 @@
   "source": "hanabank",
   "poll_mode": "scheduled-five-minute-with-manual-dispatch",
   "trigger_reason": "chain-keeper",
-  "window_started_at_utc": "2026-12-24T20:03:48.740794+00:00",
-  "window_ended_at_utc": "2026-12-24T20:04:02.324214+00:00",
+  "window_started_at_utc": "2026-12-24T20:09:09.331936+00:00",
+  "window_ended_at_utc": "2026-12-24T20:09:18.202671+00:00",
   "attempt_count": 1,
-  "last_attempt_at_utc": "2026-12-24T20:03:48.740794+00:00",
-  "last_attempt_success": false,
-  "last_success_at_utc": "2026-12-24T19:58:42.421774+00:00",
+  "last_attempt_at_utc": "2026-12-24T20:09:09.331936+00:00",
+  "last_attempt_success": true,
+  "last_success_at_utc": "2026-12-24T20:09:14.898172+00:00",
   "warnings": [],
-  "last_error": "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "last_error": null,
   "last_log_excerpt": [
-    "    html = fetch_html(now_kst)",
-    "           ^^^^^^^^^^^^^^^^^^^",
-    "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
-    "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-    "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    "rows=58 changed=True sequence=974"
   ],
   "attempt_logs": [
     {
-      "attempted_at_utc": "2026-12-24T20:03:48.740794+00:00",
-      "exit_code": 1,
-      "changed": false,
+      "attempted_at_utc": "2026-12-24T20:09:09.331936+00:00",
+      "exit_code": 0,
+      "changed": true,
       "sequence_before": 950,
-      "sequence_after": 950,
+      "sequence_after": 974,
       "log_excerpt": [
-        "    html = fetch_html(now_kst)",
-        "           ^^^^^^^^^^^^^^^^^^^",
-        "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
-        "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-        "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "rows=58 changed=True sequence=974"
       ]
     }
   ],
   "latest_published_at_kst": "2026-12-24T21:08:00+09:00",
-  "latest_captured_at_utc": "2026-12-24T19:58:31.706415+00:00",
-  "latest_sequence": 950,
-  "failure_streak": 1,
+  "latest_captured_at_utc": "2026-12-24T20:09:09.419589+00:00",
+  "latest_sequence": 974,
+  "failure_streak": 0,
   "total_failures": 1489,
   "next_delay_seconds": 300,
   "chain_driver": "github-actions-schedule"
