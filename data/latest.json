@@ -1,29 +1,29 @@
 {
   "source": "https://hanabank.com/cont/mall/mall15/mall1501/index.jsp",
-  "captured_at_utc": "2026-12-24T04:06:06.571267+00:00",
+  "captured_at_utc": "2026-12-24T04:11:23.719439+00:00",
   "basis_date_text": "2026년12월24일",
-  "published_text": "2026년12월24일 13시05분00초",
-  "published_at_kst": "2026-12-24T13:05:00+09:00",
-  "sequence": 209,
-  "viewed_text": "2026년12월24일 13시06분11초",
+  "published_text": "2026년12월24일 13시08분00초",
+  "published_at_kst": "2026-12-24T13:08:00+09:00",
+  "sequence": 211,
+  "viewed_text": "2026년12월24일 13시11분26초",
   "rates": {
     "USD": 1336.7,
     "JPY": 826.19,
     "EUR": 1428.33,
-    "CNY": 199.9,
+    "CNY": 199.89,
     "HKD": 170.58,
     "THB": 39.28,
     "TWD": 40.43,
     "PHP": 20.85,
-    "SGD": 1029.06,
-    "AUD": 871.13,
+    "SGD": 1028.98,
+    "AUD": 871.06,
     "VND": 5.14,
-    "GBP": 1707.23,
+    "GBP": 1707.57,
     "CAD": 931.08,
     "MYR": 321.98,
     "RUB": 16.13,
     "ZAR": 75.32,
-    "NOK": 134.52,
+    "NOK": 134.55,
     "NZD": 720.08,
     "DKK": 191.07,
     "MXN": 67.09,
@@ -31,16 +31,16 @@
     "BHD": 3545.34,
     "BDT": 10.7,
     "BRL": 236.73,
-    "BND": 1029.06,
+    "BND": 1028.98,
     "SAR": 356.41,
     "LKR": 4.01,
     "SEK": 127.49,
-    "CHF": 1546.66,
+    "CHF": 1545.94,
     "AED": 363.96,
-    "DZD": 9.53,
+    "DZD": 9.54,
     "OMR": 3471.95,
     "JOD": 1885.33,
-    "ILS": 405.24,
+    "ILS": 405.16,
     "EGP": 24.8,
     "INR": 14.41,
     "IDR": 7.26,
@@ -50,18 +50,18 @@
     "QAR": 366.73,
     "KES": 10.27,
     "COP": 0.39,
-    "KWD": 4274.02,
+    "KWD": 4267.2,
     "TZS": 0.47,
     "TRY": 25.89,
     "PKR": 4.83,
-    "PLN": 322.66,
+    "PLN": 322.67,
     "HUF": 3.9,
-    "NPR": 9.01,
+    "NPR": 9.0,
     "MOP": 165.49,
     "KHR": 0.33,
     "FJD": 576.45,
     "LYD": 204.31,
-    "RON": 267.08,
+    "RON": 267.05,
     "MMK": 0.64,
     "ETB": 8.27,
     "UZS": 0.11
@@ -100,11 +100,11 @@
     "CNY": {
       "country": "중국",
       "unit_label": null,
-      "cash_buy": 209.89,
-      "cash_sell": 189.91,
-      "send": 201.89,
-      "receive": 197.91,
-      "base_rate": 199.9,
+      "cash_buy": 209.88,
+      "cash_sell": 189.9,
+      "send": 201.88,
+      "receive": 197.9,
+      "base_rate": 199.89,
       "usd_rate": 0.1495
     },
     "HKD": {
@@ -150,22 +150,22 @@
     "SGD": {
       "country": "싱가포르",
       "unit_label": null,
-      "cash_buy": 1049.53,
-      "cash_sell": 1008.59,
-      "send": 1039.35,
-      "receive": 1018.77,
-      "base_rate": 1029.06,
-      "usd_rate": 0.7699
+      "cash_buy": 1049.45,
+      "cash_sell": 1008.51,
+      "send": 1039.26,
+      "receive": 1018.7,
+      "base_rate": 1028.98,
+      "usd_rate": 0.7698
     },
     "AUD": {
       "country": "호주",
       "unit_label": null,
-      "cash_buy": 888.29,
-      "cash_sell": 853.97,
-      "send": 879.84,
-      "receive": 862.42,
-      "base_rate": 871.13,
-      "usd_rate": 0.6517
+      "cash_buy": 888.21,
+      "cash_sell": 853.91,
+      "send": 879.77,
+      "receive": 862.35,
+      "base_rate": 871.06,
+      "usd_rate": 0.6516
     },
     "VND": {
       "country": "베트남",
@@ -180,12 +180,12 @@
     "GBP": {
       "country": "영국",
       "unit_label": null,
-      "cash_buy": 1740.86,
-      "cash_sell": 1673.6,
-      "send": 1724.3,
-      "receive": 1690.16,
-      "base_rate": 1707.23,
-      "usd_rate": 1.2772
+      "cash_buy": 1741.2,
+      "cash_sell": 1673.94,
+      "send": 1724.64,
+      "receive": 1690.5,
+      "base_rate": 1707.57,
+      "usd_rate": 1.2775
     },
     "CAD": {
       "country": "캐나다",
@@ -232,10 +232,10 @@
       "unit_label": null,
       "cash_buy": 0.0,
       "cash_sell": 0.0,
-      "send": 135.86,
-      "receive": 133.18,
-      "base_rate": 134.52,
-      "usd_rate": 0.1006
+      "send": 135.89,
+      "receive": 133.21,
+      "base_rate": 134.55,
+      "usd_rate": 0.1007
     },
     "NZD": {
       "country": "뉴질랜드",
@@ -310,12 +310,12 @@
     "BND": {
       "country": "브루나이",
       "unit_label": null,
-      "cash_buy": 1070.22,
-      "cash_sell": 967.32,
-      "send": 1041.4,
-      "receive": 1016.72,
-      "base_rate": 1029.06,
-      "usd_rate": 0.7699
+      "cash_buy": 1070.13,
+      "cash_sell": 967.25,
+      "send": 1041.32,
+      "receive": 1016.64,
+      "base_rate": 1028.98,
+      "usd_rate": 0.7698
     },
     "SAR": {
       "country": "사우디아라비아",
@@ -350,12 +350,12 @@
     "CHF": {
       "country": "스위스",
       "unit_label": null,
-      "cash_buy": 1577.12,
-      "cash_sell": 1516.2,
-      "send": 1562.12,
-      "receive": 1531.2,
-      "base_rate": 1546.66,
-      "usd_rate": 1.1571
+      "cash_buy": 1576.39,
+      "cash_sell": 1515.49,
+      "send": 1561.39,
+      "receive": 1530.49,
+      "base_rate": 1545.94,
+      "usd_rate": 1.1565
     },
     "AED": {
       "country": "아랍에미리트공화국",
@@ -372,9 +372,9 @@
       "unit_label": null,
       "cash_buy": 0.0,
       "cash_sell": 0.0,
-      "send": 9.64,
-      "receive": 9.42,
-      "base_rate": 9.53,
+      "send": 9.65,
+      "receive": 9.43,
+      "base_rate": 9.54,
       "usd_rate": 0.0071
     },
     "OMR": {
@@ -400,12 +400,12 @@
     "ILS": {
       "country": "이스라엘",
       "unit_label": null,
-      "cash_buy": 445.76,
-      "cash_sell": 372.83,
-      "send": 410.1,
-      "receive": 400.38,
-      "base_rate": 405.24,
-      "usd_rate": 0.3032
+      "cash_buy": 445.67,
+      "cash_sell": 372.75,
+      "send": 410.02,
+      "receive": 400.3,
+      "base_rate": 405.16,
+      "usd_rate": 0.3031
     },
     "EGP": {
       "country": "이집트",
@@ -500,12 +500,12 @@
     "KWD": {
       "country": "쿠웨이트",
       "unit_label": null,
-      "cash_buy": 4551.83,
-      "cash_sell": 3932.1,
-      "send": 4316.76,
-      "receive": 4231.28,
-      "base_rate": 4274.02,
-      "usd_rate": 3.1974
+      "cash_buy": 4544.56,
+      "cash_sell": 3925.83,
+      "send": 4309.87,
+      "receive": 4224.53,
+      "base_rate": 4267.2,
+      "usd_rate": 3.1923
     },
     "TZS": {
       "country": "탄자니아",
@@ -540,11 +540,11 @@
     "PLN": {
       "country": "폴란드",
       "unit_label": null,
-      "cash_buy": 348.47,
-      "cash_sell": 296.85,
-      "send": 326.2,
-      "receive": 319.12,
-      "base_rate": 322.66,
+      "cash_buy": 348.48,
+      "cash_sell": 296.86,
+      "send": 326.21,
+      "receive": 319.13,
+      "base_rate": 322.67,
       "usd_rate": 0.2414
     },
     "HUF": {
@@ -562,9 +562,9 @@
       "unit_label": null,
       "cash_buy": 0.0,
       "cash_sell": 0.0,
-      "send": 9.11,
-      "receive": 8.91,
-      "base_rate": 9.01,
+      "send": 9.1,
+      "receive": 8.9,
+      "base_rate": 9.0,
       "usd_rate": 0.0067
     },
     "MOP": {
@@ -612,9 +612,9 @@
       "unit_label": null,
       "cash_buy": 0.0,
       "cash_sell": 0.0,
-      "send": 270.01,
-      "receive": 264.15,
-      "base_rate": 267.08,
+      "send": 269.98,
+      "receive": 264.12,
+      "base_rate": 267.05,
       "usd_rate": 0.1998
     },
     "MMK": {
