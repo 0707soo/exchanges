@@ -1,25 +1,25 @@
 {
   "source": "hanabank",
   "poll_mode": "scheduled-five-minute-with-manual-dispatch",
-  "trigger_reason": "chain-keeper",
-  "window_started_at_utc": "2026-12-26T04:15:32.236204+00:00",
-  "window_ended_at_utc": "2026-12-26T04:15:53.584371+00:00",
+  "trigger_reason": "schedule",
+  "window_started_at_utc": "2026-12-26T04:16:48.699446+00:00",
+  "window_ended_at_utc": "2026-12-26T04:17:01.777713+00:00",
   "attempt_count": 1,
-  "last_attempt_at_utc": "2026-12-26T04:15:32.236204+00:00",
+  "last_attempt_at_utc": "2026-12-26T04:16:48.699446+00:00",
   "last_attempt_success": false,
   "last_success_at_utc": "2026-12-26T04:10:10.594596+00:00",
   "warnings": [],
-  "last_error": "RuntimeError: 환율 수집 실패: HTTPSConnectionPool(host='hanabank.com', port=443): Max retries exceeded with url: /cont/mall/mall15/mall1501/index.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='hanabank.com', port=443) at 0x7f40b9469450>, 'Connection to hanabank.com timed out. (connect timeout=5)'))",
+  "last_error": "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "last_log_excerpt": [
     "    html = fetch_html(now_kst)",
     "           ^^^^^^^^^^^^^^^^^^^",
     "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
     "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-    "RuntimeError: 환율 수집 실패: HTTPSConnectionPool(host='hanabank.com', port=443): Max retries exceeded with url: /cont/mall/mall15/mall1501/index.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='hanabank.com', port=443) at 0x7f40b9469450>, 'Connection to hanabank.com timed out. (connect timeout=5)'))"
+    "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   ],
   "attempt_logs": [
     {
-      "attempted_at_utc": "2026-12-26T04:15:32.236204+00:00",
+      "attempted_at_utc": "2026-12-26T04:16:48.699446+00:00",
       "exit_code": 1,
       "changed": false,
       "sequence_before": 1039,
@@ -29,15 +29,15 @@
         "           ^^^^^^^^^^^^^^^^^^^",
         "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
         "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
-        "RuntimeError: 환율 수집 실패: HTTPSConnectionPool(host='hanabank.com', port=443): Max retries exceeded with url: /cont/mall/mall15/mall1501/index.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='hanabank.com', port=443) at 0x7f40b9469450>, 'Connection to hanabank.com timed out. (connect timeout=5)'))"
+        "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ]
     }
   ],
   "latest_published_at_kst": "2026-12-24T21:09:00+09:00",
   "latest_captured_at_utc": "2026-12-26T04:10:05.875772+00:00",
   "latest_sequence": 1039,
-  "failure_streak": 1,
-  "total_failures": 1563,
+  "failure_streak": 2,
+  "total_failures": 1564,
   "next_delay_seconds": 300,
   "chain_driver": "github-actions-schedule"
 }
