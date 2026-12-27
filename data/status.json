@@ -2,34 +2,42 @@
   "source": "hanabank",
   "poll_mode": "scheduled-five-minute-with-manual-dispatch",
   "trigger_reason": "chain-keeper",
-  "window_started_at_utc": "2026-12-27T20:39:04.420496+00:00",
-  "window_ended_at_utc": "2026-12-27T20:39:11.995070+00:00",
+  "window_started_at_utc": "2026-12-27T20:44:20.815450+00:00",
+  "window_ended_at_utc": "2026-12-27T20:44:33.242126+00:00",
   "attempt_count": 1,
-  "last_attempt_at_utc": "2026-12-27T20:39:04.420496+00:00",
-  "last_attempt_success": true,
+  "last_attempt_at_utc": "2026-12-27T20:44:20.815450+00:00",
+  "last_attempt_success": false,
   "last_success_at_utc": "2026-12-27T20:39:09.458826+00:00",
   "warnings": [],
-  "last_error": null,
+  "last_error": "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "last_log_excerpt": [
-    "rows=58 changed=False sequence=1039"
+    "    html = fetch_html(now_kst)",
+    "           ^^^^^^^^^^^^^^^^^^^",
+    "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
+    "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
+    "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   ],
   "attempt_logs": [
     {
-      "attempted_at_utc": "2026-12-27T20:39:04.420496+00:00",
-      "exit_code": 0,
+      "attempted_at_utc": "2026-12-27T20:44:20.815450+00:00",
+      "exit_code": 1,
       "changed": false,
       "sequence_before": 1039,
       "sequence_after": 1039,
       "log_excerpt": [
-        "rows=58 changed=False sequence=1039"
+        "    html = fetch_html(now_kst)",
+        "           ^^^^^^^^^^^^^^^^^^^",
+        "  File \"/home/runner/work/exchanges/exchanges/scripts/fetch_rates.py\", line 154, in fetch_html",
+        "    raise RuntimeError(f\"환율 수집 실패: {last_error}\")",
+        "RuntimeError: 환율 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ]
     }
   ],
   "latest_published_at_kst": "2026-12-24T21:09:00+09:00",
   "latest_captured_at_utc": "2026-12-27T20:39:04.500576+00:00",
   "latest_sequence": 1039,
-  "failure_streak": 0,
-  "total_failures": 1642,
+  "failure_streak": 1,
+  "total_failures": 1643,
   "next_delay_seconds": 300,
   "chain_driver": "github-actions-schedule"
 }
